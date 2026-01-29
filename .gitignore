@@ -1,0 +1,13 @@
+# Archivos de sistema y logs
+__pycache__/
+*.pyc
+db.sqlite3
+.DS_Store
+
+# Entornos virtuales
+venv/
+env/
+.venv/
+
+# Variables de entorno (SECRETOS)
+.env
